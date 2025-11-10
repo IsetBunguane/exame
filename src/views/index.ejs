@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= projectName %></title>
+  <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <h1><%= projectName %></h1>
+    <p><%= description %></p>
+  </header>
+
+  <section>
+    <h2>Equipe</h2>
+    <ul>
+      <% if (team && team.length > 0) { %>
+        <% team.forEach(member => { %>
+          <li><strong><%= member.name %></strong> - Número: <%= member.numero %></li>
+        <% }) %>
+      <% } else { %>
+        <li>Nenhum membro cadastrado.</li>
+      <% } %>
+    </ul>
+  </section>
+
+</body>
+</html>
