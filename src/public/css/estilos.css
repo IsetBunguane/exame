@@ -1,34 +1,36 @@
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f7f9fc;
-  color: #333;
-  margin: 0;
-  padding: 0;
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #16b123;
 }
 
 header {
-  background-color: #007bff;
-  color: white;
-  padding: 20px;
-  text-align: center;
+    background: #4db1df;
+    color: rgb(20, 190, 29);
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
 }
 
-section {
-  padding: 20px;
+.team {
+    margin-top: 30px;
+    background: rgb(235, 125, 125);
+    padding: 20px;
+    border-radius: 8px;
 }
 
-h1, h2 {
-  margin: 0 0 10px 0;
+.team h2 {
+    color: #bdd62d;
 }
 
-ul {
-  list-style: none;
-  padding: 0;
+.team ul {
+    list-style: none;
+    padding: 0;
 }
 
-li {
-  background-color: #e9ecef;
-  margin-bottom: 10px;
-  padding: 10px;
-  border-radius: 5px;
+.team li {
+    margin-bottom: 10px;
+    font-size: 18px;
 }
+
